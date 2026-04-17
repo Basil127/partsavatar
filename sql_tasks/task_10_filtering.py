@@ -6,8 +6,16 @@ def get_pending_customers():
     
     # Task: Select customer email and order_date where status is 'Pending'.
     query = """
-    -- WRITE YOUR SQL HERE
+    SELECT email, order_date
+    FROM 
+        Customers NATURAL JOIN Orders
+    WHERE
+        status = 'Pending'
     """
     
     cursor.execute(query)
-    return cursor.fetchall()
+    result = cursor.fetchall()
+    print(result)
+    return result
+
+get_pending_customers()
