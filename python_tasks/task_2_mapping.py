@@ -1,10 +1,12 @@
 # Task: Dictionary Frequency Mapping
 # Instructions: Return a dictionary where keys are categories 
 # and values are the count of occurrences.
+from collections import Counter
+
 
 def count_categories(categories):
-    # TODO: Write your logic here
-    pass
+    counts = Counter(categories)
+    return counts
 
 # Test Case
 data = ['Brakes', 'Engine', 'Brakes', 'Tools', 'Engine', 'Brakes']

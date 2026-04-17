@@ -6,7 +6,14 @@ def calculate_discount(price, discount_percent):
     Instructions: Handle cases where discount_percent is 0 
     or if inputs are strings/None. Return 0 for invalid inputs.
     """
-    # TODO: Implement logic
+    if not discount_percent:
+        return 0
+    try:
+        discount_converted = float(discount_percent)
+    except (ValueError, TypeError) as e:
+        return 0
+    return price * discount_converted / 100
+        
     
 
 # Test Case
